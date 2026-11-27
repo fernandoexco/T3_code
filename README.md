@@ -1,10 +1,18 @@
 # T3_code
 
-Skills e registros para usar o [T3 Code](https://github.com/pingdotgg/t3code) remotamente pelo celular.
+Skills, automações e registros para o [T3 Code](https://github.com/pingdotgg/t3code).
 
-- `skills/t3-code-acesso-remoto/SKILL.md`: passo a passo reproduzível (T3 Connect, com alternativas Tailscale/LAN).
-- `docs/registro-2026-11-12.md`: registro da configuração feita em 2026-11-12.
+## Conteúdo do Repositório
 
-- `AGENTS.md`: instruções para qualquer agente de IA (Codex, OpenCode, Grok, Copilot, Antigravity...). `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md` apontam para ele.
+### Skills Disponíveis
+- [`skills/t3-config-idioma-ptbr/SKILL.md`](skills/t3-config-idioma-ptbr/SKILL.md): Como colocar o T3 Code em Português do Brasil (`pt-BR`) via interface ou script automatizado (PowerShell / Bash).
+- [`skills/t3-code-acesso-remoto/SKILL.md`](skills/t3-code-acesso-remoto/SKILL.md): Passo a passo reproduzível para pareamento e uso remoto pelo celular (T3 Connect / Tailscale).
 
-Para usar a skill no Claude Code, copie a pasta `skills/t3-code-acesso-remoto` para `~/.claude/skills/`.
+### Registros Técnicos
+- [`docs/registro-2026-11-27-idioma-ptbr.md`](docs/registro-2026-11-27-idioma-ptbr.md): Registro da investigação da chave de idioma no `client-settings.json` e replicação em novos computadores.
+- [`docs/registro-2026-11-12.md`](docs/registro-2026-11-12.md): Registro da configuração de acesso remoto pelo celular.
+
+### Compatibilidade com Motores de IA
+Este repositório segue o padrão universal cross-agent:
+- `AGENTS.md`: Instruções universais para **Antigravity**, **Claude Code**, **OpenAI Codex/GPT**, **OpenCode**, **Qwen Code**, **Grok** e **GitHub Copilot**.
+- `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md` integrados.

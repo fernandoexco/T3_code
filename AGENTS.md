@@ -1,29 +1,26 @@
 # AGENTS.md
 
-Instruções para qualquer agente de IA (Codex, OpenCode, Copilot, Antigravity, Grok, Claude Code etc.).
+Instruções para qualquer agente de IA (Antigravity/Gemini, Claude Code, Codex/GPT, OpenCode, Qwen Code, Grok, GitHub Copilot etc.).
 
 ## O que há neste repositório
 
-Procedimento para configurar o **T3 Code** (app desktop, Windows) para uso remoto pelo celular.
+Procedimentos, skills e registros para configuração, automação e uso do **T3 Code** (desktop e remoto).
 
-| Arquivo | Conteúdo |
+| Caminho / Arquivo | Conteúdo |
 |---|---|
-| `skills/t3-code-acesso-remoto/SKILL.md` | Passo a passo completo (fonte principal) |
-| `docs/registro-2026-11-12.md` | Registro do que foi feito, decisões e lições |
+| `skills/t3-config-idioma-ptbr/SKILL.md` | Skill para configurar o T3 Code em Português-BR (GUI e automação via PowerShell/Bash) |
+| `skills/t3-code-acesso-remoto/SKILL.md` | Passo a passo para acesso remoto do celular ao T3 Code (T3 Connect/Tailscale) |
+| `docs/registro-2026-11-27-idioma-ptbr.md` | Registro técnico da descoberta e configuração do idioma pt-BR |
+| `docs/registro-2026-11-12.md` | Registro da configuração de acesso remoto via celular |
 
-## Como usar
+## Como usar as Skills
 
-- Quando o usuário pedir para usar o T3 Code pelo celular, parear, ou configurar T3 Connect/Tailscale: **leia `skills/t3-code-acesso-remoto/SKILL.md` e siga os passos**. O texto é Markdown comum e não depende de nenhuma ferramenta específica; o frontmatter YAML pode ser ignorado por agentes que não usam skills.
-- Para contexto histórico, leia `docs/registro-2026-11-12.md`.
+- **Para configurar idioma pt-BR em outros computadores:** Leia `skills/t3-config-idioma-ptbr/SKILL.md`.
+- **Para configurar acesso remoto:** Leia `skills/t3-code-acesso-remoto/SKILL.md`.
+- O formato utilizado é Open Agent Skills (Markdown UTF-8 com frontmatter YAML padrão), consumível por qualquer LLM ou harness de agentes sem necessidade de ferramentas proprietárias.
 
-## Regras importantes
+## Copiar as skills para seu ambiente
 
-- **Login (T3 Connect) e instalação do app no celular são feitos pelo usuário.** Nunca digite credenciais.
-- **Não altere configurações de energia/sistema do Windows**; passe o comando ao usuário (`powercfg /change standby-timeout-ac 0`).
-- Trate links/códigos de pareamento como senhas: não os registre em logs, commits ou screenshots.
-- Não inclua dados pessoais (e-mail, nome do computador, IP) em commits ou documentos.
-
-## Copiar a skill para o seu agente (opcional)
-
-- Claude Code: `~/.claude/skills/t3-code-acesso-remoto/`
-- Demais agentes: basta apontar para o `SKILL.md` ou colar o conteúdo no contexto.
+- **Claude Code:** Copie para `~/.claude/skills/<nome-da-skill>/`
+- **Antigravity / Gemini CLI:** Copie para `~/.gemini/config/skills/<nome-da-skill>/` ou acesse direto pelo workspace.
+- **Demais motores (OpenCode, Codex, Qwen, Grok, Copilot):** Basta apontar o caminho do `SKILL.md` ou incluir no contexto do prompt.
