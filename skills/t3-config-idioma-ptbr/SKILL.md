@@ -92,7 +92,26 @@ echo "T3 Code configurado para pt-BR!"
 
 ---
 
-## 4. Verificação de Funcionamento
+## 4. Snippet / Prompt para Instruir Outro Agente de IA
+
+Se você estiver em outro computador e quiser pedir para qualquer agente de IA (Antigravity, Claude Code, OpenAI Codex, OpenCode, Qwen, Grok, Copilot) fazer essa configuração sozinho, envie este prompt:
+
+```markdown
+Por favor, configure o idioma da interface do T3 Code neste computador para Português do Brasil (pt-BR).
+
+Para fazer isso de forma automatizada e segura:
+1. Identifique o caminho do arquivo de configurações do cliente do T3 Code:
+   - No Windows: `$env:USERPROFILE\.t3\userdata\client-settings.json`
+   - No Linux/macOS: `~/.t3/userdata/client-settings.json`
+2. Crie a pasta `~/.t3/userdata` se ela ainda não existir.
+3. Se o arquivo `client-settings.json` já existir, leia o JSON, preserve todos os campos existentes e defina/atualize `"language": "pt-BR"`. Se não existir, crie-o contendo `{"language": "pt-BR"}`.
+4. Salve o arquivo em UTF-8.
+5. Confirme para mim que o arquivo foi atualizado com sucesso mostrando a linha com `"language": "pt-BR"`.
+```
+
+---
+
+## 5. Verificação de Funcionamento
 
 Após executar a configuração ou editar o arquivo:
 

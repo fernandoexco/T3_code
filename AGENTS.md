@@ -10,6 +10,7 @@ Procedimentos, skills e registros para configuração, automação e uso do **T3
 |---|---|
 | `skills/t3-config-idioma-ptbr/SKILL.md` | Skill para configurar o T3 Code em Português-BR (GUI e automação via PowerShell/Bash) |
 | `skills/t3-code-acesso-remoto/SKILL.md` | Passo a passo para acesso remoto do celular ao T3 Code (T3 Connect/Tailscale) |
+| `docs/snippet-prompt-agentes-ptbr.md` | Snippet / Prompt pronto para colar em outros agentes de IA |
 | `docs/registro-2026-11-27-idioma-ptbr.md` | Registro técnico da descoberta e configuração do idioma pt-BR |
 | `docs/registro-2026-11-12.md` | Registro da configuração de acesso remoto via celular |
 
