@@ -15,6 +15,7 @@ Procedimentos, skills e registros para configuração, automação e uso do **T3
 | `docs/snippet-prompt-agentes-ptbr.md` | Snippet / Prompt pronto para colar em outros agentes de IA |
 | `docs/registro-2026-11-27-idioma-ptbr.md` | Registro técnico da descoberta e configuração do idioma pt-BR |
 | `docs/registro-2026-11-12.md` | Registro da configuração de acesso remoto via celular |
+| `docs/registro-2026-12-22-conexao-opencode-mcp.md` | Registro da conexão do OpenCode ao MCP do T3 Code (OAuth 2.1, PKCE e código de pareamento) |
 
 ## Como usar as Skills
 
